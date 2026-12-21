@@ -36,9 +36,9 @@
     "@opencode/plugin": ">=2.0.2 <3"
   },
   "devDependencies": {
-    "@opencode/plugin": "2.2.5",
-    "@tsconfig/node22": "^22.0.6",
+    "@opencode/plugin": "2.6.3",
+    "@tsconfig/node22": "^22.0.8",
     "@types/bun": "latest",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }

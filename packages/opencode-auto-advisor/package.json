@@ -54,12 +54,12 @@
     }
   },
   "devDependencies": {
-    "@opencode/plugin": "2.2.5",
-    "@opentui/core": "0.8.0",
-    "@opentui/solid": "0.8.0",
+    "@opencode/plugin": "2.6.3",
+    "@opentui/core": "0.9.19",
+    "@opentui/solid": "0.9.19",
     "@types/bun": "latest",
-    "@types/node": "^26.6.5",
+    "@types/node": "^26.6.12",
     "solid-js": "1.9.17",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
